@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Certificate — Vladyslav Tsobolenko</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap');
+
+:root{
+  --bg:#f4faf9;
+  --card-bg:#ffffff;
+  --accent:#072a2b;
+  --muted:#5b7070;
+  --brand:#1cb5a3;
+  --brand-dark:#149688;
+  --pill:#e4f8f5;
+  --shadow:0 10px 30px rgba(10,20,20,0.08);
+  --radius:12px;
+  --pad:38px;
+  font-family:"Montserrat",system-ui,-apple-system,"Segoe UI",Roboto,Arial;
+}
+
+html,body{margin:0;height:100%;background:linear-gradient(180deg,var(--bg),#e9f7f5);color:var(--accent)}
+.wrap{min-height:100%;display:flex;align-items:center;justify-content:center;padding:48px}
+.card{
+  width:960px;max-width:96%;
+  background:var(--card-bg);
+  border-radius:var(--radius);
+  box-shadow:var(--shadow);
+  padding:var(--pad);
+  border:1px solid rgba(12,20,20,0.05);
+  box-sizing:border-box;
+}
+
+.header{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;}
+.logo{display:flex;align-items:center;gap:14px}
+.logo-mark{
+  width:60px;height:60px;border-radius:12px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-dark));
+  display:flex;align-items:center;justify-content:center;
+  color:white;font-size:22px;font-weight:700;letter-spacing:0.5px;
+  box-shadow:inset 0 -6px 18px rgba(0,0,0,0.08);
+}
+.logo-text{font-weight:700;font-size:18px;color:var(--accent);line-height:1.2}
+.logo-sub{font-size:12px;color:var(--muted);margin-top:3px}
+.actions{font-size:13px;color:var(--muted)}
+
+hr.sep{border:0;border-top:1px solid #dfeeee;margin:26px 0}
+
+.title{font-size:22px;margin:0;color:var(--accent);font-weight:700}
+.subtitle{color:var(--muted);margin-top:10px;font-size:13px;max-width:72%}
+
+.grid{display:flex;gap:32px;align-items:flex-start;flex-wrap:wrap;margin-top:26px}
+.col-left{flex:1 1 62%}
+.col-right{flex:0 0 260px}
+
+.label{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:0.06em}
+.value{font-size:18px;color:var(--accent);font-weight:700;margin-top:6px}
+.field{margin-bottom:20px}
+.meta-line{font-size:13px;color:var(--muted);margin-top:8px}
+
+.cert-block{
+  background:linear-gradient(180deg,#fbfefd,#f2fbf9);
+  border:1px solid rgba(28,181,163,0.15);
+  padding:16px;border-radius:10px;text-align:right;
+}
+.cert-no{display:inline-block;background:var(--pill);padding:8px 12px;border-radius:8px;color:var(--brand);font-weight:700}
+
+.signature{margin-top:16px;display:flex;gap:10px;align-items:center;}
+.sig-rect{
+  width:120px;height:36px;border-radius:6px;
+  background:linear-gradient(90deg,#f8fffe,#e3f9f6);
+  border:1px solid rgba(28,181,163,0.12);
+  display:flex;align-items:center;justify-content:center;
+  color:var(--brand);font-weight:700;
+}
+
+.qr{
+  margin-top:16px;
+  width:100px;
+  height:100px;
+  background:#e4f8f5;
+  border-radius:12px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:10px;
+  color:var(--brand);
+  text-align:center;
+  padding:6px;
+  box-sizing:border-box;
+}
+
+/* FOOTER */
+.footer{
+  margin-top:38px;border-top:1px dashed #cde6e3;
+  padding-top:18px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;
+  color:var(--muted);font-size:13px;
+}
+.footer-left strong{color:var(--accent);font-weight:700}
+.uuid{font-family:monospace;background:#f7fcfb;padding:6px 8px;border-radius:6px;color:#0c5047;border:1px solid rgba(41,89,81,0.04);font-size:12px}
+
+@media print{
+  body{background:white}
+  .wrap{padding:0}
+  .card{box-shadow:none;border:1px solid #eee;width:100%;border-radius:4px;padding:20mm}
+  .actions{display:none}
+}
+</style>
+</head>
+
+<body>
+  <div class="wrap">
+    <article class="card" role="document" aria-label="Certificate">
+      <header class="header">
+        <div class="logo">
+          <div class="logo-mark">M</div>
+          <div>
+            <div class="logo-text">Mitra Learning</div>
+            <div class="logo-sub">Professional Training Platform</div>
+          </div>
+        </div>
+        <div class="actions">Certificate viewer • Public</div>
+      </header>
+
+      <hr class="sep" />
+
+      <section>
+        <h1 class="title">Certificate of Completion</h1>
+        <div class="subtitle">
+          This certifies that the individual named below has successfully completed the required training and has been issued this certificate.
+        </div>
+
+        <div class="grid">
+          <div class="col-left">
+            <div class="field">
+              <div class="label">Name</div>
+              <div class="value">Vladyslav Tsobolenko</div>
+            </div>
+
+            <div class="field">
+              <div class="label">Date of birth</div>
+              <div class="value">1992-08-21</div>
+            </div>
+
+            <div class="field">
+              <div class="label">Date of issue</div>
+              <div class="value">2025-11-11</div>
+              <div class="meta-line">Issued by Mitra Learning — digitally verified</div>
+            </div>
+          </div>
+
+          <aside class="col-right">
+            <div class="cert-block" role="complementary" aria-label="Certificate number">
+              <div style="font-size:12px;color:var(--muted)">Certificate No</div>
+              <div class="cert-no" style="margin-top:8px">13241938</div>
+              <div style="margin-top:10px;font-size:12px;color:var(--muted)">Verified</div>
+            </div>
+
+            <div class="signature">
+              <div style="font-size:12px;color:var(--muted)">Signature</div>
+              <div class="sig-rect">SIGN</div>
+            </div>
+
+            <div style="margin-top:12px;font-size:12px;color:var(--muted)">Instructor</div>
+            <div style="margin-top:6px;font-weight:700;color:var(--accent)">Training Manager</div>
+
+            <div class="qr">QR Code<br>Verify Online</div>
+          </aside>
+        </div>
+      </section>
+
+      <footer class="footer" role="contentinfo">
+        <div class="footer-left">
+          <div><strong>Mitra Learning Platform</strong> — developed and delivered by Mintra AS</div>
+          <div style="margin-top:6px">Copyright © 2025 Mitra</div>
+        </div>
+        <div style="text-align:right">
+          <div class="uuid">UUID: 592a2b7f-b5f1-4597-b599-6ee1e6b36bdf</div>
+        </div>
+      </footer>
+    </article>
+  </div>
+</body>
+</html>
